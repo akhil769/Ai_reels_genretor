@@ -1,0 +1,2 @@
+file 'Screenshot 2026-01-07 155627.png'
+duration 1
